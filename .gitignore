@@ -1,0 +1,79 @@
+# Environment files
+.env
+.env.*
+!.env.*example
+!**/.env.example
+ccs-env-bundle.zip
+supabase/.branches/_current_branch
+
+# Uploaded user files
+docs/reference/*
+apps/backend/uploads/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.venv.*/
+*.egg-info/
+
+# Node / Bun / Turbo / Next.js
+node_modules/
+dist/
+.turbo/
+.next/
+*.tsbuildinfo
+
+# Project-local toolchain binaries (.tools/ bootstrap: bun + uv)
+.tools/
+
+# Fleet harness state (HANDOFF/journals/session logs; see AGENTS.md §7)
+.fleet/
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.openidea/
+
+# Supabase local ephemeral runtime state
+supabase/.temp/
+
+# Private agent & design scratch directories (AGENTS.md §7)
+.subagents/
+scratch/
+stitch_*
+.claude/
+.cursor/
+.qoder/
+plans/
+
+# Fleet local development artifacts (not project source)
+DONE_MEANS.md
+PROGRESS.md
+PROMPT.md
+
+# Local test scripts and browser automation
+test-browser-*.cjs
+test-browser-*.js
+test-navigation.js
+
+# Playwright test artifacts
+playwright-report/
+test-results/
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Local database dumps and exports
+*.sql.dump
+*.sql.gz
+
+# OS / editor temp files
+.DS_Store
+*.swp
+*.swo
+*~
